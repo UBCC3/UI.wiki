@@ -1,12 +1,12 @@
 ## Contents
-1. [Dependency](#dependency)
+1. [Prerequisites](#prerequisites)
 2. [Prepare To Build](#prepare-to-build)
 3. [Auth0 Authentication Config](#prepare-to-build)
 4. [Config Environment File](#config-environment-file)
 5. [Build](#build)
 6. [Continue to set up backend](#continue-to-set-up-backend)
 
-## Dependency
+## Prerequisites
 1. Node.js
 2. Angular CLI
 3. Auth0
