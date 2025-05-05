@@ -12,7 +12,6 @@ Dependency and installation guidance for Node.js, NVM, NPM, AngularCLI and other
 - NVM for Windows [https://github.com/coreybutler/nvm-windows](https://github.com/coreybutler/nvm-windows)
 - Node Package Manager (NPM) [https://docs.npmjs.com/about-npm](https://docs.npmjs.com/about-npm)
 - Angular CLI [https://angular.dev/tools/cli/setup-local](https://angular.dev/tools/cli/setup-local)
-## Config Environment File
 
 ## Auth0 Authentication Config
 1. Go to Auth0 official website address [https://auth0.com/](https://auth0.com/) create an account or sign up
@@ -69,4 +68,15 @@ APIs
 |   |-- read:profile
 |-- Machine To Machine Applications
     |-- <created API name> (Test Application): authorized
+```
+## Config Environment File
+1. Create a file named `.env` in the project root directory
+2. Fill in following environment variables 
+```
+AUTH0_DOMAIN = (can be found on Auth0 dashboard > Applications> Applications> [your application name] > Settings > Basic Information)
+AUTH0_CLIENTID = (can be found on Auth0 dashboard > Applications> Applications> [your application name] > Settings > Basic Information)
+AUTH0_SECRET = (can be found on Auth0 dashboard > Applications> Applications> [your application name] > Settings > Basic Information)
+AUTH0_AUDIENCE = (can be found on Auth0 dashboard > Applications> APIs > [your API name] > Settings > General Settings > Identifier)
+AUTH0_ISSUER = (same as AUTH0_DOMAIN) 
+AUTH0_ALGO = RS256
 ```
