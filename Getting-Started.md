@@ -16,7 +16,7 @@ Dependency and installation guidance for Node.js, NVM, NPM, AngularCLI and other
 
 ## Auth0 Authentication Config
 1. Go to Auth0 official website address [https://auth0.com/](https://auth0.com/) create an account or sign up
-2. Create a **Single Page Applications** with the following necessary configuration
+2. Create a **Single Page Applications** with the following configuration
 * **Replace** all **localhost** with **your own domain** if you are deploying in production environment
 * This is an example auth0 configuration for setting up **local developing environment** only
 * Some value will be changed along develop
@@ -25,38 +25,48 @@ Dependency and installation guidance for Node.js, NVM, NPM, AngularCLI and other
 Applications  
 |
 |-- Basic Information
-│   │   Name: MolMaker
-│   │   Description: (optional)
+│   │-- Name: MolMaker
+│   │-- Description: (optional)
 │
 |-- Application Properties
-|   │   Application Logo: (use default or your own)
-|   │   Application Type: Single Page Application
+|   │-- Application Logo: (use default or your own)
+|   │-- Application Type: Single Page Application
 |
 |-- Application URIs
 |   |-- Application Login URL (empty for now)
 |   |-- Allowed Callback URLs
-|   |   |   http://localhost:4200/callback, 
-|   |   |   http://localhost:4200 
+|   |   |-- http://localhost:4200/callback, 
+|   |   |-- http://localhost:4200 
 |   |-- Allowed Logout URLs
-|   |   |   http://localhost:4200
+|   |   |-- http://localhost:4200
 |   |-- Allowed Web Origins
-|       |   http://localhost:4200
+|       |-- http://localhost:4200
 |
 |-- Cross-Origin Authentication
 |   |-- Allow Cross-Origin Authentication (checked ✅)
 |
 |-- ID Token Expiration
-|   |   Maximum ID Token Lifetime: 36000
+|   |-- Maximum ID Token Lifetime: 36000
 |
 |-- Refresh Token Expiration
 |   |-- Set Idle Refresh Token Lifetime (checked ✅)
 |   |-- Idle Refresh Token Lifetime: 1296000
 |   |-- Set Maximum Refresh Token Lifetime (checked ✅)
 |   |-- Maximum Refresh Token Lifetime: 2592000
+|
 |-- Advanced Settings
     |-- Grant Types
         |-- Implicit (checked ✅)
         |-- Authorization Code (checked ✅)
         |-- Refresh Token (checked ✅)
-
+```
+3. Create an API from the left panel with following config
+```
+APIs
+|
+|-- Permissions
+|   |-- read:users
+|   |-- read:profile
+|-- Machine To Machine Applications
+    |-- <created API name> (Test Application): authorized
 ```
