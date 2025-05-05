@@ -101,7 +101,7 @@ export const environment = {
 };
 ```
 
-## Build
+## Building & Deploying
 1. `npm run build` or `ng build`
 2. Move those compressed built files to web root on your frontend server
 
