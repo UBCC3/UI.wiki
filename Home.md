@@ -2,10 +2,10 @@
 
 # MOLMAKER
 
-1. [What is Molmaker?](https://github.com/UBCC3/UI/wiki#what-is-molmaker)
-2. [What is MolMaker For?](https://github.com/UBCC3/UI/wiki#what-is-molmaker-for)
-3. [What Problem Does MolMaker Solve?](https://github.com/UBCC3/UI/wiki#what-problem-does-molmaker-solve)
-4. [Our Vision and Outlook](https://github.com/UBCC3/UI/wiki#what-problem-does-molmaker-solve)
+1. [What is Molmaker?](#what-is-molmaker)
+2. [What is MolMaker For?](i#what-is-molmaker-for)
+3. [What Problem Does MolMaker Solve?](#what-problem-does-molmaker-solve)
+4. [Our Vision and Outlook](#what-problem-does-molmaker-solve)
 
 ## What is Molmaker?
 MolMaker is an open-source scientific computing platform designed for quantum chemistry education and research. Inspired by commercial tools like WebMO, MolMaker enables users to run advanced computational chemistry simulations directly from their web browser—without needing to install or configure complex software environments. The platform integrates a modern Angular frontend with a Python FastAPI backend to provide an intuitive, responsive, and scalable user experience for both students and researchers.
