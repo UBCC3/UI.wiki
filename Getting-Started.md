@@ -1,4 +1,10 @@
 ## Contents
+1. [Dependency](#dependency)
+2. [Prepare To Build](#prepare-to-build)
+3. [Auth0 Authentication Config](#prepare-to-build)
+4. [Config Environment File](#config-environment-file)
+5. [Build](#build)
+6. [Continue to set up backend](#continue-to-set-up-backend)
 
 ## Dependency
 1. Node.js
@@ -70,6 +76,7 @@ APIs
 |-- Machine To Machine Applications
     |-- <created API name> (Test Application): authorized
 ```
+
 ## Config Environment File
 1. Create a file named `.env` in the project root directory
 2. Fill in following environment variables 
@@ -93,3 +100,9 @@ export const environment = {
     },
 };
 ```
+
+## Build
+1. `npm run build` or `ng build`
+2. Move those compressed built files to web root on your frontend server
+
+## Continue to set up backend
